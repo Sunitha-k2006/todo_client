@@ -1,0 +1,57 @@
+/* Page wrapper */
+.todoList {
+  min-height: 100vh;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;       /* centers horizontally */
+  padding-top: 40px;
+  gap: 20px;
+}
+
+/* Heading */
+.todoList h3,
+.todoList .MuiTypography-root {
+  text-align: center;
+}
+
+/* Input box container */
+.box {
+  width: 100%;
+  max-width: 500px;
+}
+
+/* Alerts centered */
+.MuiAlert-root {
+  width: 100%;
+  max-width: 500px;
+}
+
+/* Todo list */
+ul {
+  list-style: none;
+  padding: 0;
+  width: 100%;
+  max-width: 500px;
+}
+
+/* Each todo item */
+li {
+  background: #ffffff;
+  margin-bottom: 12px;
+  padding: 12px 16px;
+  border-radius: 8px;
+
+  border: 1.5px solid #000;   /* ✅ black border */
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Todo text */
+li h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 500;
+}
